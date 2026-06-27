@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcial P3 - Login y Registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor-principal">
+        <div class="tarjeta">
+            <h1 class="titulo" id="titulo-formulario">Iniciar sesión</h1>
+
+            <p class="mensaje-global" id="mensaje-global" aria-live="polite"></p>
+
+            <!-- Formulario de Login -->
+            <form id="formulario-login" class="formulario activo" novalidate>
+                <div class="campo">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" name="email" autocomplete="email">
+                    <span class="error" id="error-login-email"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" name="password" autocomplete="current-password">
+                    <span class="error" id="error-login-password"></span>
+                </div>
+
+                <button type="submit" class="btn-principal" id="btn-login">Iniciar sesión</button>
+
+                <p class="enlace-cambio">
+                    ¿No tienes cuenta?
+                    <a href="#" id="enlace-registro">Registrarse</a>
+                </p>
+            </form>
+
+            <!-- Formulario de Registro -->
+            <form id="formulario-registro" class="formulario" novalidate>
+                <div class="campo">
+                    <label for="registro-nombre">Nombre y apellido</label>
+                    <input type="text" id="registro-nombre" name="nombre" autocomplete="name">
+                    <span class="error" id="error-registro-nombre"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="registro-email">Email</label>
+                    <input type="email" id="registro-email" name="email" autocomplete="email">
+                    <span class="error" id="error-registro-email"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="registro-password">Contraseña</label>
+                    <input type="password" id="registro-password" name="password" autocomplete="new-password">
+                    <span class="error" id="error-registro-password"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="registro-confirmacion">Confirmar contraseña</label>
+                    <input type="password" id="registro-confirmacion" name="confirmacion" autocomplete="new-password">
+                    <span class="error" id="error-registro-confirmacion"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="registro-nacimiento">Fecha de nacimiento</label>
+                    <input type="date" id="registro-nacimiento" name="nacimiento">
+                    <span class="error" id="error-registro-nacimiento"></span>
+                </div>
+
+                <div class="campo campo-checkbox">
+                    <label class="label-checkbox">
+                        <input type="checkbox" id="registro-terminos" name="terminos">
+                        Acepto los términos y condiciones
+                    </label>
+                    <span class="error" id="error-registro-terminos"></span>
+                </div>
+
+                <button type="submit" class="btn-principal" id="btn-registro">Registrarse</button>
+
+                <p class="enlace-cambio">
+                    ¿Ya tienes cuenta?
+                    <a href="#" id="enlace-login">Iniciar sesión</a>
+                </p>
+            </form>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

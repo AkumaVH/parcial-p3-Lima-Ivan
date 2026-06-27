@@ -1,0 +1,189 @@
+/* Reset básico */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8e8e8;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Contenedor principal con Flexbox */
+.contenedor-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Tarjeta blanca centrada */
+.tarjeta {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px 36px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 24px;
+    color: #222;
+}
+
+/* Mensajes globales de éxito o error */
+.mensaje-global {
+    text-align: center;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    display: none;
+}
+
+.mensaje-global.visible {
+    display: block;
+}
+
+.mensaje-global.exito {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.mensaje-global.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Formularios: solo uno visible a la vez */
+.formulario {
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.formulario.activo {
+    display: flex;
+}
+
+/* Campos del formulario */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #444;
+}
+
+.campo input[type="text"],
+.campo input[type="email"],
+.campo input[type="password"],
+.campo input[type="date"] {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.campo input.input-error {
+    border-color: #dc3545;
+}
+
+/* Checkbox de términos */
+.campo-checkbox {
+    margin-top: 4px;
+}
+
+.label-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.label-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Mensajes de error debajo de cada campo */
+.error {
+    font-size: 0.8rem;
+    color: #dc3545;
+    min-height: 1em;
+}
+
+/* Botón azul principal */
+.btn-principal {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-principal:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-principal:disabled {
+    background-color: #93b4f5;
+    cursor: not-allowed;
+}
+
+/* Enlaces para cambiar entre Login y Registro */
+.enlace-cambio {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    color: #555;
+}
+
+.enlace-cambio a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.enlace-cambio a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive básico */
+@media (max-width: 480px) {
+    .tarjeta {
+        padding: 28px 20px;
+    }
+
+    .titulo {
+        font-size: 1.3rem;
+    }
+}
